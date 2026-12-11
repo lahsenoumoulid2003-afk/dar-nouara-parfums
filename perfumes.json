@@ -1,0 +1,74 @@
+[
+  {
+    "id": "rose-mgouna",
+    "name": "Rose de M'Gouna",
+    "family": "floral",
+    "color": "#C2436A",
+    "top": "Poivre rose, litchi",
+    "heart": "Rose de Damas",
+    "base": "Musc blanc",
+    "size": "50 ml",
+    "price": 390,
+    "story": "Les roses de la vallée du Dadès, cueillies à l'aube en mai."
+  },
+  {
+    "id": "fleur-oranger",
+    "name": "Fleur d'Oranger",
+    "family": "floral",
+    "color": "#E39A35",
+    "top": "Bigarade, néroli",
+    "heart": "Fleur d'oranger",
+    "base": "Miel, musc",
+    "size": "50 ml",
+    "price": 340,
+    "story": "L'odeur des jardins de Marrakech au mois de mars."
+  },
+  {
+    "id": "menthe-the",
+    "name": "Menthe & Thé",
+    "family": "frais",
+    "color": "#5E9E80",
+    "top": "Menthe verte, citron",
+    "heart": "Thé vert",
+    "base": "Sucre, bois blond",
+    "size": "50 ml",
+    "price": 310,
+    "story": "Le premier verre de thé, servi de haut."
+  },
+  {
+    "id": "cedre-atlas",
+    "name": "Cèdre de l'Atlas",
+    "family": "boise",
+    "color": "#4A6650",
+    "top": "Bergamote, genévrier",
+    "heart": "Cèdre de l'Atlas",
+    "base": "Vétiver, mousse",
+    "size": "50 ml",
+    "price": 420,
+    "story": "Une forêt d'Azrou après la pluie."
+  },
+  {
+    "id": "ambre-fes",
+    "name": "Ambre de Fès",
+    "family": "oriental",
+    "color": "#A35F26",
+    "top": "Cardamome, cannelle",
+    "heart": "Ciste labdanum",
+    "base": "Vanille, ambre",
+    "size": "50 ml",
+    "price": 460,
+    "story": "Les échoppes d'épices de la médina, en fin de journée."
+  },
+  {
+    "id": "oud-saharien",
+    "name": "Oud Saharien",
+    "family": "oriental",
+    "color": "#5C2F2A",
+    "top": "Safran",
+    "heart": "Oud, rose sèche",
+    "base": "Encens, cuir",
+    "size": "50 ml",
+    "price": 520,
+    "story": "Une nuit sous la tente à Merzouga."
+  }
+]

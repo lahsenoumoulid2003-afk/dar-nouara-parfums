@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar Nouara · Parfums de Marrakech</title>
+  <meta name="description" content="Six parfums composés à Marrakech à partir de matières du Maroc : rose de M'Gouna, fleur d'oranger, cèdre de l'Atlas, oud.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#collection">Aller à la collection</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="#">Dar Nouara</a>
+    <nav aria-label="Navigation principale">
+      <a href="#collection">Parfums</a>
+      <a href="#atelier">L'atelier</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Six parfums composés à Marrakech, avec les fleurs, les bois et les épices du Maroc.</h1>
+      <p class="lede">Chaque flacon est rempli à la main dans notre atelier de la médina. Choisissez un parfum ci-dessous pour voir ses notes.</p>
+    </section>
+
+    <section id="collection" class="collection" aria-labelledby="collection-title">
+      <div class="showcase" aria-live="polite">
+        <svg class="bottle" viewBox="0 0 200 300" role="img" aria-labelledby="bottle-title">
+          <title id="bottle-title">Flacon du parfum sélectionné</title>
+          <defs>
+            <clipPath id="glass">
+              <path d="M40 110 Q40 92 58 92 H142 Q160 92 160 110 V262 Q160 282 140 282 H60 Q40 282 40 262 Z"/>
+            </clipPath>
+            <linearGradient id="shine" x1="0" x2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".45"/>
+              <stop offset=".35" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect class="cap" x="74" y="18" width="52" height="54" rx="6"/>
+          <rect class="neck" x="86" y="70" width="28" height="24"/>
+          <g clip-path="url(#glass)">
+            <rect class="glass-bg" x="40" y="92" width="120" height="190"/>
+            <rect class="liquid" x="40" y="128" width="120" height="160"/>
+            <rect x="40" y="92" width="120" height="190" fill="url(#shine)"/>
+          </g>
+          <path class="glass-edge" d="M40 110 Q40 92 58 92 H142 Q160 92 160 110 V262 Q160 282 140 282 H60 Q40 282 40 262 Z"/>
+          <rect class="label" x="50" y="176" width="100" height="54" rx="2"/>
+          <text class="label-brand" x="100" y="196" text-anchor="middle">Dar Nouara</text>
+          <text class="label-name" id="label-name" x="100" y="216" text-anchor="middle"></text>
+        </svg>
+
+        <div class="details">
+          <h2 id="detail-name"></h2>
+          <p class="story" id="detail-story"></p>
+          <dl class="notes">
+            <div><dt>Tête</dt><dd id="note-top"></dd></div>
+            <div><dt>Cœur</dt><dd id="note-heart"></dd></div>
+            <div><dt>Fond</dt><dd id="note-base"></dd></div>
+          </dl>
+          <p class="price" id="detail-price"></p>
+        </div>
+      </div>
+
+      <div class="catalogue">
+        <h2 id="collection-title">La collection</h2>
+        <div class="filters" role="group" aria-label="Filtrer par famille">
+          <button type="button" data-family="tous" aria-pressed="true">Tous</button>
+          <button type="button" data-family="floral" aria-pressed="false">Floral</button>
+          <button type="button" data-family="frais" aria-pressed="false">Frais</button>
+          <button type="button" data-family="boise" aria-pressed="false">Boisé</button>
+          <button type="button" data-family="oriental" aria-pressed="false">Oriental</button>
+        </div>
+        <ul class="perfume-list" id="perfume-list"></ul>
+        <p class="load-error" id="load-error" hidden>La collection n'a pas pu être chargée. Rechargez la page pour réessayer.</p>
+      </div>
+    </section>
+
+    <section id="atelier" class="atelier" aria-labelledby="atelier-title">
+      <h2 id="atelier-title">De la fleur au flacon</h2>
+      <ol class="steps">
+        <li>
+          <h3>Cueillette</h3>
+          <p>Les roses viennent de Kelaat M'Gouna, la fleur d'oranger des vergers autour de Marrakech, le cèdre du Moyen Atlas.</p>
+        </li>
+        <li>
+          <h3>Macération</h3>
+          <p>Chaque composition repose six semaines à l'abri de la lumière avant d'être filtrée.</p>
+        </li>
+        <li>
+          <h3>Mise en flacon</h3>
+          <p>Nous remplissons et étiquetons chaque flacon à la main, par séries de cinquante.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Venir à l'atelier</h2>
+      <p>Derb Example, Médina de Marrakech<br>Du lundi au samedi, de 10 h à 19 h</p>
+      <p><a class="button" href="mailto:contact@example.ma">Écrire à l'atelier</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Dar Nouara est une marque fictive : ce site est une démonstration.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
